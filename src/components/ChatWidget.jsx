@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 
 // Point this at your backend. Override with a .env file (VITE_API_BASE_URL=...)
 // if your backend isn't running on localhost:5000.
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000/api";
+const API_BASE_URL = "https://ai-chatbot-backend-awgj.onrender.com/api";
 
 // Where we remember the current conversation's sessionId across page reloads.
 const SESSION_STORAGE_KEY = "chatbot_session_id";
